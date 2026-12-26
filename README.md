@@ -1,7 +1,6 @@
 ### Hi there 👋  &thinsp;&thinsp;I'm Ajit Singh Kamal
 
-- 🎉 &thinsp;&thinsp; I am a Frontend Developer building accessible and performant user interfaces.
-- 🔭 &thinsp;&thinsp; I’m currently working with ReactJs and Vue.
+- 🧑🏾‍💻 &thinsp;&thinsp; I am a Frontend Developer building accessible and performant user interfaces.
 
 #### How to reach me: 
 📫 &thinsp;&thinsp; [ajitsinghkamal@gmail.com](mailto:ajitsinghkamal@gmail.com)
